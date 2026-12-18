@@ -1,0 +1,16 @@
+{
+  "name": "schicht-coach",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp: Schichtplan, Aufgaben mit XP, Übergabe-Check und Ideen für Gastro-Teams",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js",
+    "demo:reset": "node --disable-warning=ExperimentalWarning scripts/demo.js --reset",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
